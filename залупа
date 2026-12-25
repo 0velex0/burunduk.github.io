@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сервер Бурундуки — IP: burunduki.netmc.ru</title>
+</head>
+<body style="background:#141518; color:#fff; font-family:sans-serif; display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; margin:0; gap:16px;">
+    <h2>Сервер Minecraft «Бурундуки» (1.21.11)</h2>
+    <p>IP: <b>burunduki.netmc.ru</b></p>
+    <a class="lobbymc-vote" data-style="a" data-theme="dark" href="https://lobbymc.com/server/burunduki-netmc-ru/#vote">Голосовать за сервер Burunduki.netmc.ru на LobbyMC</a>
+    <script async src="https://lobbymc.com/w.js?v=1"></script>
+</body>
+</html>
+
